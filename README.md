@@ -2,7 +2,7 @@
 
 Skills de agente que eu uso no dia a dia para fazer engenharia de verdade, não *vibe coding*.
 
-Inspirado em [mattpocock/skills](https://github.com/mattpocock/skills): cada skill é **pequena, fácil de adaptar e combinável**. Funciona com qualquer modelo e qualquer agente que leia `SKILL.md` (Claude Code, Codex, Copilot, Gemini CLI, Cursor e outros). Copie, mexa, faça a sua versão.
+Funciona com qualquer modelo e qualquer agente que leia `SKILL.md` (Claude Code, Codex, Copilot, Gemini CLI, Cursor e outros). Copie, mexa, faça a sua versão.
 
 ## Skills disponíveis
 
