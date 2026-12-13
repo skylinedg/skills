@@ -1,0 +1,23 @@
+{
+  "name": "skylinedg",
+  "owner": {
+    "name": "SkylineDG",
+    "url": "https://github.com/skylinedg"
+  },
+  "description": "Skills de agente da SkylineDG, como plugin instalável.",
+  "plugins": [
+    {
+      "name": "skylinedg-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Skills de agente para engenharia de verdade (eliminação segura de bloat e mais).",
+      "category": "engineering",
+      "keywords": [
+        "engineering",
+        "skills",
+        "refactoring",
+        "dead-code"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "skylinedg-skills",
+  "version": "0.1.0",
+  "description": "Skills de agente para engenharia de verdade: eliminação segura de bloat e mais. Pequenas, adaptáveis e combináveis.",
+  "author": {
+    "name": "SkylineDG",
+    "url": "https://github.com/skylinedg"
+  },
+  "repository": "https://github.com/skylinedg/skills",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "skills",
+    "refactoring",
+    "dead-code",
+    "bloat"
+  ],
+  "skills": [
+    "./skills/engineering/thanos-snap"
+  ]
+}
